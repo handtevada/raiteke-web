@@ -29,35 +29,35 @@ const events = [
   {
     date: '01 Feb 2015',
     desc: `I made the switch from Java to .Net C#. Over the years, 
-    I've accumulated extensive experience working on various projects in this domain. 
-    The team here is not only strong but also exceptionally pleasant to work with.`,
+    I accumulated extensive experience working on various projects in this domain. 
+    The team here was not only strong but also exceptionally pleasant to work with.`,
     title: 'Start working at Clicknext Co., Ltd.',
     image: '/img/resume/clicknext.png',
   },
   {
     date: '01 May 2019',
-    desc: `Software engineer. I engage with cutting-edge technologies such as GCP, DevOps, 
+    desc: `I worked as a software engineer. I engaged with cutting-edge technologies such as GCP, DevOps, 
     NodeJs, and .Net Core, particularly in the realm of cloud computing. 
-    The organizational culture at this workplace is something I truly cherish and love.`,
+    The organizational culture at this workplace was something I truly cherished and loved.`,
     title: 'Start working at Tangerine Co., Ltd.',
     image: '/img/resume/tangerine.png',
   },
   {
     date: '02 Sep 2020',
     desc: `I transitioned from a permanent job to an outsourcing role, 
-    and it's been a challenge for me to adapt to the work style of an outsourced employee. 
-    In my current position as a Full Stack Developer (working with React JS & Node JS), 
-    our team operates from home three weeks out of the month. 
-    This arrangement means I no longer have to contend with the congestion of public services in Bangkok, 
-    making my work experience more efficient and enjoyable.`,
+    and it was a challenge for me to adapt to the work style of an outsourced employee. 
+    I worked as a Full Stack Developer (React JS & Node JS), 
+    and our team operated from home three weeks out of the month. 
+    This arrangement meant I no longer had to contend with the congestion of public services in Bangkok, 
+    which made my work experience more efficient and enjoyable.`,
     title: 'Start working Outsource at True Corp',
     image: '/img/resume/true.svg',
   },
   {
     date: '03 April 2023',
-    desc: `I work here as senior software engineer. Going to office just one day per month, Absolutely i love it.
-    We primarily use .NET C# as our main programming language. For handling numerous transactions, we rely on Hangfire.
-    Working here presents a constant challenge for me.`,
+    desc: `I worked here as a senior software engineer. I went to the office just one day per month, and I absolutely loved it.
+    We primarily used .NET C# as our main programming language. For handling numerous transactions, we relied on Hangfire.
+    Working here was a constant challenge for me.`,
     title: 'Start working at Zortout Co., Ltd',
     image: '/img/resume/zort.jpg',
   },
