@@ -1,23 +1,26 @@
-import React from 'react';
+import { Archivo } from 'next/font/google';
 
-// Components
 import Navbar from 'components/navbar';
 import Meta from 'components/meta';
 import Footer from 'components/footer';
 
-// Styles
 import 'styles/globals.css';
-import 'react-vertical-timeline-component/style.min.css';
+
+const archivo = Archivo({
+  subsets: ['latin'],
+  axes: ['wdth'],
+  variable: '--font-archivo',
+});
 
 export default function App({ Component, pageProps }) {
   return (
-    <>
+    <div className={`${archivo.variable} flex min-h-svh flex-col font-sans`}>
       <Meta data={pageProps.meta} />
-      <div className='container mx-auto p-4'>
-        <Navbar />
+      <Navbar />
+      <main className='grow'>
         <Component {...pageProps} />
-      </div>
+      </main>
       <Footer />
-    </>
+    </div>
   );
 }

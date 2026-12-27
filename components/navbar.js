@@ -2,70 +2,71 @@ import React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 
-import { IconContext } from 'react-icons';
-import { GiHamburgerMenu } from 'react-icons/gi';
-import { RiCloseFill } from 'react-icons/ri';
-
 import menuList from 'utils/constants/menu';
 
 const Navbar = () => {
-  const router = useRouter();
+  const { pathname } = useRouter();
   const [isOpen, setIsOpen] = React.useState(false);
-
-  const handleClick = () => {
-    setIsOpen(!isOpen);
-  };
-
-  const handleNavigation = (path) => {
-    setIsOpen(false);
-    router.push(path);
-  };
+  const close = () => setIsOpen(false);
 
   return (
-    <div className='relative'>
-      <nav className='flex justify-between items-center'>
-        <Link href='/'>
-          <a className='text-4xl font-bold'>
-            KEERATI<span className='text-sky-500'>.</span>
-          </a>
+    <header
+      className='absolute inset-x-0 top-0 z-50'
+      onKeyDown={(e) => e.key === 'Escape' && close()}
+    >
+      <nav
+        aria-label='Main'
+        className='mx-auto flex max-w-[100rem] items-center justify-between px-5 py-5 md:px-10 md:py-7'
+      >
+        <Link href='/' onClick={close} className='display text-2xl'>
+          KEERATI
+          <span className='dot' />
         </Link>
-        <div className='hidden md:block'>
-          {menuList.map((item, index) => {
-            return (
-              <Link key={index} href={item.href}>
-                <a key={index} className='p-2 hover:text-sky-500'>
-                  {item.name}
-                </a>
-              </Link>
-            );
-          })}
-        </div>
-        <div className='sm:block md:hidden'>
-          <IconContext.Provider value={{ size: '2em' }}>
-            {isOpen ? (
-              <RiCloseFill onClick={handleClick} />
-            ) : (
-              <GiHamburgerMenu onClick={handleClick} />
-            )}
-          </IconContext.Provider>
-        </div>
-      </nav>
-      {isOpen && (
-        <div className='p-4 absolute bg-white/90 w-full z-50'>
-          {menuList.map((item, index) => {
-            return (
-              <div
-                key={index}
-                className='hover:text-sky-500'
-                onClick={() => handleNavigation(item.href)}
+
+        <ul className='hidden gap-7 md:flex'>
+          {menuList.map(({ href, name }) => (
+            <li key={href}>
+              <Link
+                href={href}
+                aria-current={pathname === href ? 'page' : undefined}
+                className='py-2 decoration-sun decoration-2 underline-offset-8 hover:underline aria-[current=page]:font-semibold aria-[current=page]:underline'
               >
-                <p className='p-2 my-2 rounded-sm bg-gray-200'>{item.name}</p>
-              </div>
-            );
-          })}
-        </div>
-      )}
-    </div>
+                {name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <button
+          type='button'
+          aria-expanded={isOpen}
+          aria-controls='mobile-menu'
+          onClick={() => setIsOpen(!isOpen)}
+          className='-mr-3 cursor-pointer p-3 font-semibold md:hidden'
+        >
+          {isOpen ? 'Close' : 'Menu'}
+        </button>
+      </nav>
+
+      <ul
+        id='mobile-menu'
+        hidden={!isOpen}
+        className='border-y border-line bg-sky px-5 py-4 md:hidden'
+      >
+        {menuList.map(({ href, name }) => (
+          <li key={href}>
+            <Link
+              href={href}
+              onClick={close}
+              aria-current={pathname === href ? 'page' : undefined}
+              className='display block py-3 text-3xl aria-[current=page]:text-deep'
+            >
+              {name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </header>
   );
 };
 

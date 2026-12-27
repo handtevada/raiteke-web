@@ -1,5 +1,4 @@
 import { FaBtc, FaRocket, FaCamera } from 'react-icons/fa';
-import { VscLaw } from 'react-icons/vsc';
 import { LuBrainCircuit } from 'react-icons/lu';
 
 const interests = [

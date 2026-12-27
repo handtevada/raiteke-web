@@ -1,22 +1,16 @@
-import React from 'react';
-import PropTypes from 'prop-types';
-
 const Paper = ({ title, desc, children }) => {
   return (
-    <div className='paper__container rounded-lg p-6 overflow-scroll bg-gradient-to-b from-gray-200'>
-      <h1 className='mb-2'>
-        <span className='text-3xl font-semibold mr-2'>{title}</span>
-        <span className='text-xl'>{desc}</span>
-      </h1>
-      <div>{children}</div>
+    <div className='mx-auto max-w-[100rem] px-5 pt-32 pb-20 md:px-10 md:pt-44 md:pb-32'>
+      <header className='mb-14 md:mb-24'>
+        <h1 className='display text-[clamp(3.25rem,11vw,10rem)]'>
+          {title}
+          <span className='dot' />
+        </h1>
+        <p className='mt-7 text-lg text-mute md:text-xl'>{desc}</p>
+      </header>
+      {children}
     </div>
   );
-};
-
-Paper.propTypes = {
-  title: PropTypes.string.isRequired,
-  desc: PropTypes.string.isRequired,
-  children: PropTypes.node.isRequired,
 };
 
 export default Paper;
