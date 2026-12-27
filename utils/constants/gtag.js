@@ -1,10 +1,10 @@
-export const GA_TRACKING_ID = 'UA-41203707-3';
+export const GA_TRACKING_ID = 'G-LRJFLSW4KQ';
 
-// https://developers.google.com/analytics/devguides/collection/gtagjs/pages
-export const pageview = (url) => {
-  window.gtag('config', GA_TRACKING_ID, {
-    page_path: url,
-  });
+// The gtag snippet in _document counts the first page. Client-side navigations
+// are sent from _app with this.
+// https://developers.google.com/analytics/devguides/collection/ga4/views
+export const pageview = () => {
+  window.gtag?.('event', 'page_view', { page_location: window.location.href });
 };
 
 // https://developers.google.com/analytics/devguides/collection/gtagjs/events
