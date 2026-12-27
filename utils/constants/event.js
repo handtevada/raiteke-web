@@ -29,16 +29,16 @@ const events = [
   {
     date: '01 Feb 2015',
     desc: `I made the switch from Java to .Net C#. Over the years, 
-    I've accumulated extensive experience working on various projects in this domain. 
-    The team here is not only strong but also exceptionally pleasant to work with.`,
+    I accumulated extensive experience working on various projects in this domain. 
+    The team here was not only strong but also exceptionally pleasant to work with.`,
     title: 'Start working at Clicknext Co., Ltd.',
     image: '/img/resume/clicknext.png',
   },
   {
     date: '01 May 2019',
-    desc: `Software engineer. I engage with cutting-edge technologies such as GCP, DevOps, 
+    desc: `I worked as a software engineer. I engaged with cutting-edge technologies such as GCP, DevOps, 
     NodeJs, and .Net Core, particularly in the realm of cloud computing. 
-    The organizational culture at this workplace is something I truly cherish and love.`,
+    The organizational culture at this workplace was something I truly cherished and loved.`,
     title: 'Start working at Tangerine Co., Ltd.',
     image: '/img/resume/tangerine.png',
   },
