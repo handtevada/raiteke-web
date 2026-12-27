@@ -5,7 +5,7 @@ const defaultData = {
   title: 'Home',
   keyword: '',
   description: '',
-  image: 'https://raiteke.com/img/bg.jpg',
+  image: 'https://keerati.xyz/img/bg.jpg',
 };
 
 const Meta = ({ data = defaultData }) => {
@@ -13,7 +13,7 @@ const Meta = ({ data = defaultData }) => {
     title = '',
     keyword = '',
     description = '',
-    image = 'https://raiteke.com/img/bg.jpg',
+    image = 'https://keerati.xyz/img/bg.jpg',
   } = data;
   const websiteUrl = 'https://keerati.xyz/';
 

@@ -45,19 +45,19 @@ const events = [
   {
     date: '02 Sep 2020',
     desc: `I transitioned from a permanent job to an outsourcing role, 
-    and it's been a challenge for me to adapt to the work style of an outsourced employee. 
-    In my current position as a Full Stack Developer (working with React JS & Node JS), 
-    our team operates from home three weeks out of the month. 
-    This arrangement means I no longer have to contend with the congestion of public services in Bangkok, 
-    making my work experience more efficient and enjoyable.`,
+    and it was a challenge for me to adapt to the work style of an outsourced employee. 
+    I worked as a Full Stack Developer (React JS & Node JS), 
+    and our team operated from home three weeks out of the month. 
+    This arrangement meant I no longer had to contend with the congestion of public services in Bangkok, 
+    which made my work experience more efficient and enjoyable.`,
     title: 'Start working Outsource at True Corp',
     image: '/img/resume/true.svg',
   },
   {
     date: '03 April 2023',
-    desc: `I work here as senior software engineer. Going to office just one day per month, Absolutely i love it.
-    We primarily use .NET C# as our main programming language. For handling numerous transactions, we rely on Hangfire.
-    Working here presents a constant challenge for me.`,
+    desc: `I worked here as a senior software engineer. I went to the office just one day per month, and I absolutely loved it.
+    We primarily used .NET C# as our main programming language. For handling numerous transactions, we relied on Hangfire.
+    Working here was a constant challenge for me.`,
     title: 'Start working at Zortout Co., Ltd',
     image: '/img/resume/zort.jpg',
   },
