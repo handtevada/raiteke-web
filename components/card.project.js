@@ -1,52 +1,33 @@
-import React from 'react';
-import PropTypes from 'prop-types';
-import { IconContext } from 'react-icons';
+const CardProject = ({ title, github, demo, blog, content }) => {
+  const links = [
+    { name: 'Demo', href: demo },
+    { name: 'GitHub', href: github },
+    { name: 'Blog post', href: blog },
+  ].filter(({ href }) => href);
 
-const CardProject = ({ title, github, demo, blog, icon, content }) => {
   return (
-    <div>
-      <div className='bg-gradient-to-r from-white p-4 rounded-md'>
-        <div className='flex flex-row h-20'>
-          <div className='flex-none pr-2'>
-            <IconContext.Provider value={{ color: '#363636', size: '3em' }}>
-              {icon}
-            </IconContext.Provider>
-          </div>
-          <div className='grow'>
-            <h4 className='font-bold'>{title}</h4>
-            <p className='text-sm card__desc'>{content}</p>
-          </div>
-        </div>
-        <div className='flex justify-left gap-4'>
-          {blog && (
-            <a href={blog} target='_blank'>
-              <button className='hover:text-sky-500 font-medium'>Blog</button>
-            </a>
-          )}
-
-          {github && (
-            <a href={github} target='_blank'>
-              <button className='hover:text-sky-500 font-medium'>Github</button>
-            </a>
-          )}
-          {demo && (
-            <a href={demo} target='_blank'>
-              <button className='hover:text-sky-500 font-medium'>Demo</button>
-            </a>
-          )}
-        </div>
+    <article className='grid gap-x-10 gap-y-4 border-t border-line py-8 first:border-t-0 first:pt-0 lg:grid-cols-8'>
+      <h3 className='display text-3xl md:text-4xl lg:col-span-5'>{title}</h3>
+      <div className='lg:col-span-3'>
+        <p className='max-w-prose'>{content}</p>
+        <ul className='mt-4 flex flex-wrap gap-x-6 gap-y-2'>
+          {links.map(({ name, href }) => (
+            <li key={name}>
+              <a
+                href={href}
+                target='_blank'
+                rel='noreferrer'
+                aria-label={`${title}: ${name}`}
+                className='link inline-block py-1'
+              >
+                {name}
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
-    </div>
+    </article>
   );
-};
-
-CardProject.prototype = {
-  title: PropTypes.string.isRequired,
-  github: PropTypes.string,
-  demo: PropTypes.string,
-  blog: PropTypes.string,
-  icon: PropTypes.string.isRequired,
-  content: PropTypes.string.isRequired,
 };
 
 export default CardProject;

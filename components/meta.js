@@ -1,10 +1,9 @@
 import React from 'react';
 import Head from 'next/head';
-import PropTypes from 'prop-types';
 
 const defaultData = {
   title: 'Home',
-  keywords: '',
+  keyword: '',
   description: '',
   image: 'https://raiteke.com/img/bg.jpg',
 };
@@ -12,7 +11,7 @@ const defaultData = {
 const Meta = ({ data = defaultData }) => {
   const {
     title = '',
-    keywords = '',
+    keyword = '',
     description = '',
     image = 'https://raiteke.com/img/bg.jpg',
   } = data;
@@ -21,7 +20,7 @@ const Meta = ({ data = defaultData }) => {
   return (
     <Head>
       <meta name='viewport' content='width=device-width, initial-scale=1' />
-      <meta name='keywords' content={keywords} />
+      <meta name='keywords' content={keyword} />
       <meta name='description' content={description} />
 
       {/* Open Graph / Facebook  */}
@@ -39,14 +38,12 @@ const Meta = ({ data = defaultData }) => {
       <meta property='twitter:image' content={image} />
 
       <meta charSet='utf-8' />
-      <link rel='icon' href='/favicon.ico' />
+      <link rel='icon' href='/favicon.ico' sizes='32x32' />
+      <link rel='icon' href='/icon.svg' type='image/svg+xml' />
+      <link rel='apple-touch-icon' href='/apple-touch-icon.png' />
       <title>{`${title.toUpperCase()} | KEERATI`}</title>
     </Head>
   );
-};
-
-Meta.propTypes = {
-  data: PropTypes.object.isRequired,
 };
 
 export default Meta;

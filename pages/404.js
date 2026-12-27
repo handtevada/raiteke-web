@@ -1,14 +1,16 @@
-import React from 'react';
+import Link from 'next/link';
+
+import Paper from 'components/paper.container';
 
 import metaDictionary from 'utils/constants/meta';
 
 const NotFound = () => {
   return (
-    <section className='py-64'>
-      <div className='flex justify-center items-center h-5/6'>
-        <h1 className='text-2xl'>404 | This page could not be found.</h1>
-      </div>
-    </section>
+    <Paper title='404' desc='This page could not be found.'>
+      <Link href='/' className='link'>
+        Back to home
+      </Link>
+    </Paper>
   );
 };
 

@@ -1,27 +1,19 @@
-import React from 'react';
-import PropTypes from 'prop-types';
-
 const CardBlog = ({ title, thumbnail, link, content }) => {
   return (
-    <a href={link} target='_blank'>
-      <div className='bg-gradient-to-r from-white p-4 rounded-md'>
-        <div className='grid grid-cols-3 gap-2'>
-          <img src={thumbnail} alt={title} />
-          <div className='col-span-2'>
-            <h4 className='font-bold'>{title}</h4>
-            <p className='text-sm'>{content}</p>
-          </div>
-        </div>
+    <a href={link} target='_blank' rel='noreferrer' className='group block'>
+      <div className='flex aspect-[2/1] items-center justify-center overflow-hidden bg-white p-8'>
+        <img
+          src={thumbnail}
+          alt=''
+          className='max-h-full max-w-full transition-transform duration-700 ease-out-expo group-hover:scale-105 motion-reduce:transition-none'
+        />
       </div>
+      <h2 className='display mt-6 text-3xl decoration-sun decoration-4 underline-offset-8 group-hover:underline md:text-4xl'>
+        {title}
+      </h2>
+      <p className='mt-4 max-w-prose'>{content}</p>
     </a>
   );
-};
-
-CardBlog.prototype = {
-  link: PropTypes.string.isRequired,
-  title: PropTypes.string.isRequired,
-  content: PropTypes.string.isRequired,
-  thumbnail: PropTypes.string.isRequired,
 };
 
 export default CardBlog;

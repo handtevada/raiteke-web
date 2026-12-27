@@ -1,5 +1,3 @@
-import React from 'react';
-
 import Paper from 'components/paper.container';
 import CardBlog from 'components/card.blog';
 
@@ -8,17 +6,13 @@ import blogs from 'utils/constants/blog';
 
 const Blogs = () => {
   return (
-    <section className='py-6'>
-      <Paper title='Blogs' desc='My writing channel.'>
-        <div className='pt-8'>
-          <div className='grid grid-cols-1 md:grid-cols-3 gap-4'>
-            {blogs.map((blog) => {
-              return <CardBlog key={blog.title} {...blog} />;
-            })}
-          </div>
-        </div>
-      </Paper>
-    </section>
+    <Paper title='Blogs' desc='My writing channel.'>
+      <div className='grid gap-x-10 gap-y-16 md:grid-cols-2'>
+        {blogs.map((blog) => (
+          <CardBlog key={blog.title} {...blog} />
+        ))}
+      </div>
+    </Paper>
   );
 };
 

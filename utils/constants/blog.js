@@ -1,7 +1,7 @@
 const blogs = [
   {
     title: 'Engineer Indy',
-    link: 'https://engineer-indy.notion.site',
+    link: 'https://engineer-indy.notion.site/Engineer-Indy-cb54bf3a8b0d4149b08a423e62802111',
     thumbnail: '/img/blogs/blog-engineer-indy2.png',
     content:
       "This blog is about my interest. Ex. Technology, Programming, Engineer, Philosophy, Favorite movie, Reviews. It's my experience.",

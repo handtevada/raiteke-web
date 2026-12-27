@@ -1,14 +1,16 @@
-import React from 'react';
+import Link from 'next/link';
+
+import Paper from 'components/paper.container';
 
 import metaDictionary from 'utils/constants/meta';
 
 const ServerError = () => {
   return (
-    <section className='py-64'>
-      <div className='flex justify-center items-center h-5/6'>
-        <h1 className='text-2xl'>500 | Server error occurred.</h1>
-      </div>
-    </section>
+    <Paper title='500' desc='Server error occurred.'>
+      <Link href='/' className='link'>
+        Back to home
+      </Link>
+    </Paper>
   );
 };
 
